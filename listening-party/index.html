@@ -33,10 +33,10 @@
 .timeline h3 { font-family: "Arial Black", Arial, sans-serif; text-transform: uppercase; font-size: 1rem; margin: 2px 0 6px; color: #E52330; }
 .timeline p { margin: 0 0 8px; }
 .yours { font-weight: 700; margin-top: 8px !important; }
-.room { margin: 22px 0 0; }
-.room svg { width: 100%; height: auto; display: block; border: 1px solid #777; background: #000; }
-.room figcaption { font-size: .9rem; color: #aaa; margin-top: 6px; }
 .who { color: #ddd; }
+.clip { margin: 28px 0 0; }
+.clip video { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; background: #000; border: 1px solid #777; }
+.clip figcaption { font-size: .9rem; color: #aaa; margin-top: 6px; }
 .close .card { margin-top: 22px; }
 </style>
 </head>
@@ -60,6 +60,12 @@
 <a class="card primary" href="https://aguocha.com/booking/#book"><strong>Let’s talk about your song <span aria-hidden="true">↗</span></strong></a>
 <p class="dm">Prefer to message? DM me on <a href="https://www.instagram.com/djaguocha/">Instagram</a> or <a href="https://www.tiktok.com/@agu_ocha">TikTok</a>.</p>
 
+
+<figure class="clip">
+<video src="../assets/listening-party-clip.mp4" poster="../assets/listening-party-poster.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="Listening party clip" aria-describedby="clip-cap"></video>
+<figcaption id="clip-cap">From a listening party I ran.</figcaption>
+</figure>
+
 <section aria-labelledby="h-how">
 <h2 id="h-how">How the night works.</h2>
 <ol class="timeline" role="list">
@@ -67,45 +73,10 @@
 <li data-n="2"><h3>The night</h3><p>I put your logos and merch art up on the projectors and the venue’s screens, set out your merch table, and set up the lights and DJ rig.</p><p>My hypeman warms up the crowd between sets, never over your song. I film your performance and, at the afterparty, your fans’ reactions, with guests who are happy to be filmed.</p></li>
 <li data-n="3"><h3>After</h3><p>I edit the footage, then post it across my channels on a schedule we agree, with your OK on every post.</p><p class="yours">The footage is yours, and you keep your rights and your merch income.</p></li>
 </ol>
-<figure class="room">
-<svg viewBox="0 0 360 300" role="img" aria-labelledby="room-t" aria-describedby="room-d" xmlns="http://www.w3.org/2000/svg">
-<title id="room-t">Illustrated room layout</title>
-<desc id="room-d">A side view of a small room: your logos and merch art on the projector wall and screens, a merch table, the DJ booth with lights above, the hypeman to one side, you in the performance spot, a camera filming you, and your guests in front.</desc>
-<g fill="none" stroke="#fff" stroke-width="2">
-<rect x="14" y="14" width="332" height="150"/>
-<path d="M108 14 l-12 26 h24 z M180 14 l-12 26 h24 z M252 14 l-12 26 h24 z" stroke-width="1.5"/>
-<rect x="24" y="44" width="26" height="92"/><rect x="310" y="44" width="26" height="92"/>
-<rect x="148" y="196" width="64" height="34"/><circle cx="166" cy="213" r="8"/><circle cx="194" cy="213" r="8"/>
-<rect x="24" y="214" width="74" height="16"/>
-<line x1="186" y1="196" x2="146" y2="104" stroke-dasharray="4 4" stroke-width="1"/><line x1="186" y1="196" x2="220" y2="104" stroke-dasharray="4 4" stroke-width="1"/>
-<circle cx="122" cy="186" r="7"/><path d="M122 193 v22 M122 215 l-7 14 M122 215 l7 14 M122 200 l10 -6 M132 194 l3 -2"/>
-<path d="M318 196 h14 v10 h-14 z M325 206 v12 M325 218 l-8 12 M325 218 l8 12 M325 218 v12"/>
-</g>
-<rect x="128" y="58" width="108" height="46" fill="#E52330"/>
-<text x="182" y="86" fill="#fff" font-family="Arial Black, Arial, sans-serif" font-size="13" text-anchor="middle">YOUR LOGO</text>
-<g fill="#E52330"><rect x="27" y="60" width="20" height="8"/><rect x="27" y="80" width="20" height="8"/><rect x="313" y="60" width="20" height="8"/><rect x="313" y="80" width="20" height="8"/>
-<rect x="32" y="206" width="12" height="8"/><rect x="50" y="206" width="12" height="8"/><rect x="68" y="206" width="12" height="8"/></g>
-<ellipse cx="262" cy="230" rx="22" ry="5" fill="none" stroke="#E52330" stroke-width="2"/>
-<circle cx="262" cy="186" r="7" fill="#E52330"/><path d="M262 193 v22 M262 215 l-7 14 M262 215 l7 14 M262 200 l-9 6 M262 200 l9 -8" stroke="#E52330" stroke-width="2" fill="none"/>
-<line x1="318" y1="200" x2="272" y2="190" stroke="#fff" stroke-width="1" stroke-dasharray="2 4"/>
-<g fill="#fff"><circle cx="60" cy="262" r="6"/><circle cx="96" cy="266" r="6"/><circle cx="132" cy="262" r="6"/><circle cx="168" cy="266" r="6"/><circle cx="204" cy="262" r="6"/><circle cx="240" cy="266" r="6"/><circle cx="276" cy="262" r="6"/><circle cx="312" cy="266" r="6"/></g>
-<g fill="#ddd" font-family="Segoe UI, Arial, sans-serif" font-size="17">
-<text x="180" y="54" text-anchor="middle">LIGHTS</text>
-<text x="56" y="130" text-anchor="start">SCREENS</text>
-<text x="20" y="248" text-anchor="start">MERCH</text>
-<text x="180" y="248" text-anchor="middle">DJ BOOTH</text>
-<text x="112" y="174" text-anchor="middle">HYPEMAN</text>
-<text x="350" y="248" text-anchor="end">CAMERA</text>
-<text x="180" y="294" text-anchor="middle">YOUR GUESTS</text>
-</g>
-<text x="262" y="170" fill="#E52330" font-family="Arial Black, Arial, sans-serif" font-size="17" text-anchor="middle">YOU</text>
-</svg>
-<figcaption>How the room could look. Illustration, not a photo.</figcaption>
-</figure>
 </section>
 
 <section class="close">
-<p class="who">I’m a DJ and producer, and I’ve run a listening party for another artist. You’ll talk with me directly.</p>
+<p class="who">I’m a DJ and producer. You’ll talk with me directly.</p>
 <p>The call is free, takes about an hour, and there’s no commitment. We’ll go through pricing and any add-ons there; just bring your release date and a rough guest count.</p>
 <a class="card primary" href="https://aguocha.com/booking/#book"><strong>Let’s talk about your song <span aria-hidden="true">↗</span></strong></a>
 </section>
@@ -115,5 +86,20 @@
 <a href="../privacy.html">Privacy &amp; your information</a>
 </footer>
 </div>
+<script>
+(function () {
+  var v = document.querySelector('.clip video');
+  if (!v || !('IntersectionObserver' in window)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData)) return;
+  var userPaused = false, auto = false;
+  v.addEventListener('pause', function () { if (!auto) userPaused = true; auto = false; });
+  v.addEventListener('play', function () { if (!auto) userPaused = false; auto = false; });
+  new IntersectionObserver(function (entries) {
+    var on = entries[0].intersectionRatio >= 0.5;
+    if (on && v.paused && !userPaused) { auto = true; v.play().catch(function () { auto = false; }); }
+    else if (!on && !v.paused) { auto = true; v.pause(); }
+  }, { threshold: 0.5 }).observe(v);
+})();
+</script>
 </body>
 </html>
