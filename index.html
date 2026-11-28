@@ -5,41 +5,82 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <meta name="color-scheme" content="dark light">
-  <meta name="description" content="DJ services from DJ Agu Ocha. Book a free call about your event, follow for upcoming dates, listen on Spotify or Apple Music, or explore Pass the Mic and Bubble House.">
+  <meta name="description" content="DJ Agu Ocha: upcoming shows, parties and company events, club and festival bookings, and ways for artists to collaborate (Pass the Mic, listening parties). Listen on Spotify or Apple Music.">
   <title>DJ Services | DJ Agu Ocha</title>
   <link rel="stylesheet" href="assets/homepage-v35.css">
 <style>.hero{grid-template-columns:minmax(0,1fr)}.listen-links{display:flex;flex-wrap:wrap;gap:12px}.listen-links .button{display:inline-flex;align-items:center;gap:10px}.listen-links .button,.events .button,.artists .button{background:#000;color:#fff;border:2px solid #fff}.artists .button{background:#fff;color:#000;border-color:#000}</style>
-<link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"></head>
+<link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>
+.routes{display:grid;gap:10px;margin-top:18px;max-width:560px}
+.route{display:block;border:1px solid #fff;padding:13px 16px;color:#fff;text-decoration:none}
+.route strong{display:block;font-size:17px;line-height:1.3}
+.route>span{display:block;font-size:14px;color:#ccc;margin-top:2px}
+.route:hover,.route:focus-visible{border-color:var(--red)}
+.hero-upcoming{align-self:start;padding:8px 0 40px}
+.upcoming-title{font-size:13px;letter-spacing:.15em;text-transform:uppercase;margin:0 0 12px;font-weight:700}
+.poster-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px}
+.poster-card{display:block;color:#fff;text-decoration:none}
+.poster-card img{display:block;width:100%;height:auto;border:1px solid #555}
+.poster-card:only-child{max-width:260px}
+.poster-card:hover img,.poster-card:focus-visible img{border-color:var(--red)}
+.poster-when{display:block;font-weight:700;font-size:14px;margin-top:8px}
+.poster-cta{display:inline-block;font-size:13px;margin-top:2px;border-bottom:2px solid var(--red)}
+.upcoming-more{font-size:13px;margin:14px 0 0;color:#ccc}
+.upcoming-more a{color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:801px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;column-gap:5%}.hero-upcoming{padding-top:40px}}
+@media(max-width:560px){.hero-copy{display:contents}.hero-upcoming{order:-3;padding:0 0 6px}.hero .service-intro{order:-2;margin:14px 0 0}.routes{order:-1;margin:10px 0 30px}.poster-row{gap:10px}.poster-when{font-size:13px}#hero-title{font-size:44px;margin-bottom:34px}#hero-title .tagline-tail{font-size:22px;margin-top:8px}}
+</style>
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <a class="wordmark" href="#top" aria-current="page" aria-label="DJ Agu Ocha, back to top"><img class="header-mask" src="assets/geometric-mask.png" width="56" height="56" alt=""><span><span class="dj">DJ</span> AGU OCHA</span></a>
-  <nav aria-label="Main navigation"><a href="#events">Events</a><a href="https://aguocha.com/pass-the-mic.html">Pass the Mic</a><a href="https://aguocha.com/bubble-house.html">Bubble House</a><a class="nav-primary" href="https://aguocha.com/booking/">Book a call <span aria-hidden="true">↗</span></a></nav>
+  <nav aria-label="Main navigation"><a href="https://aguocha.com/events/">Events &amp; parties</a><a href="https://aguocha.com/pass-the-mic.html">Pass the Mic</a><a href="https://aguocha.com/bubble-house.html">Bubble House</a><a class="nav-primary" href="https://aguocha.com/booking/">Book a call <span aria-hidden="true">↗</span></a></nav>
 </header>
 <main id="main">
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="hero-copy">
-    
+
     <p class="service-label">DJ services for your next event.</p>
     <h1 id="hero-title">Good Vibes Only <span class="tagline-tail">When I'm in Your Town</span></h1>
-    <p class="service-intro">Planning an event? Tell me what you have in mind.</p>
-    <div class="hero-actions"><a class="button" href="https://aguocha.com/booking/">Book a free call <span aria-hidden="true">↗</span></a></div>
+    <p class="service-intro">What brings you here?</p>
+    <nav class="routes" aria-label="Choose your path">
+      <a class="route" href="https://aguocha.com/events/"><strong>Hire me for your party <span aria-hidden="true">↗</span></strong><span>Company parties, weddings, birthdays</span></a>
+      <a class="route" href="https://aguocha.com/booking/"><strong>Club residencies &amp; festivals <span aria-hidden="true">↗</span></strong><span>For venues, promoters and festival organisers</span></a>
+      <a class="route" href="#artists"><strong>Collaborate as an artist <span aria-hidden="true">↓</span></strong><span>Perform live, or launch your song</span></a>
+    </nav>
+  </div>
+  <div class="hero-upcoming" id="events" aria-labelledby="upcoming-title">
+    <h2 id="upcoming-title" class="upcoming-title">Upcoming shows</h2>
+    <div class="poster-row">
+      <a class="poster-card" href="/tour/#npa" data-end="2026-11-28T21:00:00-05:00"><img src="/assets/no-public-address-poster.jpg" width="540" height="846" alt="" decoding="async" fetchpriority="high"><span class="sr">No Public Address. </span><span class="poster-when">Sat, Nov 28 · 6–9 PM · Cambridge</span><span class="poster-cta">Details &amp; tickets <span aria-hidden="true">↗</span></span></a>
+      <a class="poster-card" href="/tour/#dec18" data-end="2026-12-19T01:00:00-05:00"><img src="/assets/1-house-2-parties-flyer.webp" width="768" height="1152" alt="" decoding="async"><span class="sr">1 House / 2 Parties. </span><span class="poster-when">Fri, Dec 18 · 8 PM–1 AM · Boston</span><span class="poster-cta">Details &amp; address <span aria-hidden="true">↗</span></span></a>
+    </div>
+    <p class="upcoming-more">More dates on <a href="https://www.instagram.com/djaguocha/">Instagram <span aria-hidden="true">↗</span></a></p>
   </div>
 </section>
-<section class="events" id="events" aria-labelledby="events-title"><div class="section-heading"><span class="section-number">01 / OUT &amp; ABOUT</span><span class="section-caption">FOR THE PEOPLE IN THE ROOM</span></div><div class="events-grid"><h2 id="events-title">See you<br> out there.</h2><div class="honest-status"><p>Next: <a href="/tour/">No Public Address · Sat, Nov 28 · Cambridge <span aria-hidden="true">↗</span></a></p><a class="button" href="https://www.instagram.com/djaguocha/">Follow on Instagram <span aria-hidden="true">↗</span></a></div></div></section>
-<section class="spotify-block" id="listen" aria-labelledby="listen-title"><div class="spotify-copy"><p class="eyebrow">02 / LISTEN</p><h2 id="listen-title">Take the<br>music with you.</h2></div><div class="spotify-card listen-links"><a class="button" href="https://open.spotify.com/artist/5ymz8gAPHU5sgDUhdhVqzh"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M6.5 9.3c3.7-1.1 7.9-.8 11 1M7.2 12.4c3-.8 6.4-.5 9 1M7.9 15.3c2.4-.6 4.9-.4 7 .8" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a><a class="button" href="https://music.apple.com/us/artist/dj-agu-ocha/6785595320"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#fff"/><path d="M15.8 5.5v9.2a2.3 2.3 0 1 1-1.4-2.1V8.3L9.6 9.4v6.6a2.3 2.3 0 1 1-1.4-2.1V7.4z" fill="#000"/></svg>Apple Music</a></div></section>
 <section class="artists section-light" id="artists" aria-labelledby="artists-title">
-<div class="section-heading"><span class="section-number">03 / FOR THE ARTISTS</span><span class="section-caption">FIND YOUR EVENT</span></div>
-<h2 id="artists-title">Got something to share?</h2><p class="program-intro">Explore the event, then tell me about your act.</p>
+<div class="section-heading"><span class="section-number">01 / FOR THE ARTISTS</span><span class="section-caption">FIND YOUR EVENT</span></div>
+<h2 id="artists-title">Let’s work together.</h2>
 <div class="program-grid">
 <article class="program-panel"><h3>Pass<br> the Mic.</h3><p>An occasional live event for local artists.</p><a class="button section-cta" href="https://aguocha.com/pass-the-mic.html">Explore Pass the Mic <span aria-hidden="true">↗</span></a></article>
-<article class="program-panel"><h3>Bubble<br> House.</h3><p>House &amp; EDM in a bubble-tent setting.</p><a class="button section-cta" href="https://aguocha.com/bubble-house.html">Explore Bubble House <span aria-hidden="true">↗</span></a></article>
+<article class="program-panel"><h3>Releasing<br> a song?</h3><p>Launch it with a listening party.</p><a class="button section-cta" href="https://aguocha.com/listening-party/">Explore the listening party <span aria-hidden="true">↗</span></a></article>
 </div></section>
+<section class="spotify-block" id="listen" aria-labelledby="listen-title"><div class="spotify-copy"><p class="eyebrow">02 / LISTEN</p><h2 id="listen-title">Take the<br>music with you.</h2></div><div class="spotify-card listen-links"><a class="button" href="https://open.spotify.com/artist/5ymz8gAPHU5sgDUhdhVqzh"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M6.5 9.3c3.7-1.1 7.9-.8 11 1M7.2 12.4c3-.8 6.4-.5 9 1M7.9 15.3c2.4-.6 4.9-.4 7 .8" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a><a class="button" href="https://music.apple.com/us/artist/dj-agu-ocha/6785595320"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#fff"/><path d="M15.8 5.5v9.2a2.3 2.3 0 1 1-1.4-2.1V8.3L9.6 9.4v6.6a2.3 2.3 0 1 1-1.4-2.1V7.4z" fill="#000"/></svg>Apple Music</a></div></section>
 
 </main>
 <footer><div class="footer-main"><span class="footer-name">AGU OCHA</span><a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><a href="https://aguocha.com/privacy.html">Privacy &amp; your information</a></div></footer>
 
+<script>
+(function () {
+  var now = Date.now(), left = 0;
+  document.querySelectorAll('.poster-card[data-end]').forEach(function (c) {
+    if (now > Date.parse(c.getAttribute('data-end'))) c.remove(); else left++;
+  });
+  if (!left) { var r = document.querySelector('.poster-row'); if (r) r.remove(); var t = document.getElementById('upcoming-title'); if (t) t.textContent = 'Next dates'; }
+})();
+</script>
 </body>
 </html>
 
