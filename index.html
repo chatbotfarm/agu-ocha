@@ -28,15 +28,34 @@
 .upcoming-more a{color:#fff}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(min-width:801px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;column-gap:5%}.hero-upcoming{padding-top:40px}}
-@media(max-width:560px){.hero-copy{display:contents}.hero-upcoming{order:-3;padding:0 0 6px}.hero .service-intro{order:-2;margin:14px 0 0}.routes{order:-1;margin:10px 0 30px}.poster-row{gap:10px}.poster-when{font-size:13px}#hero-title{font-size:44px;margin-bottom:34px}#hero-title .tagline-tail{font-size:22px;margin-top:8px}}
+@media(max-width:560px){.hero-upcoming{order:-1;padding:0 0 26px}.poster-row{gap:10px}.poster-when{font-size:13px}.hero .service-intro{margin-top:14px}.routes{margin-bottom:34px}#hero-title{font-size:44px}#hero-title .tagline-tail{font-size:22px;margin-top:8px}}
+.section-video{display:block;width:100%;height:auto;margin:0 0 6px;background:#000}
+.section-video.spin{width:min(100%,300px)}
+.session-figure{margin:22px 0 30px;max-width:760px}
+.session-figure figcaption{font-size:14px;margin-top:8px;color:#333}
+.menu-toggle{display:none}
+@media(max-width:899px){
+.js .site-header{flex-wrap:nowrap;align-items:center;position:relative}
+.js .menu-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:48px;margin-left:auto;background:none;border:1px solid #fff;color:#fff;cursor:pointer;padding:0}
+.js .menu-toggle:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.js .site-header nav{display:none}
+.js .site-header.open nav{display:flex;position:absolute;left:0;right:0;top:100%;z-index:20;flex-direction:column;align-items:stretch;gap:0;background:#000;border-bottom:1px solid #555;padding:4px 0 10px}
+.js .site-header.open nav a{justify-content:flex-start;padding:12px 0;font-size:17px;border-bottom:1px solid #222}
+.bars,.bars::before,.bars::after{display:block;width:22px;height:2px;background:#fff;position:relative;transition:transform .15s}
+.bars::before,.bars::after{content:"";position:absolute;left:0}
+.bars::before{top:-7px}.bars::after{top:7px}
+.open .bars{background:transparent}.open .bars::before{top:0;transform:rotate(45deg)}.open .bars::after{top:0;transform:rotate(-45deg)}
+}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <a class="wordmark" href="#top" aria-current="page" aria-label="DJ Agu Ocha, back to top"><img class="header-mask" src="assets/geometric-mask.png" width="56" height="56" alt=""><span><span class="dj">DJ</span> AGU OCHA</span></a>
-  <nav aria-label="Main navigation"><a href="https://aguocha.com/events/">Events &amp; parties</a><a href="https://aguocha.com/pass-the-mic.html">Pass the Mic</a><a href="https://aguocha.com/bubble-house.html">Bubble House</a><a class="nav-primary" href="https://aguocha.com/booking/">Book a call <span aria-hidden="true">↗</span></a></nav>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button>
+  <nav id="site-nav" aria-label="Main navigation"><a href="https://aguocha.com/events/">Events &amp; parties</a><a href="https://aguocha.com/pass-the-mic.html">Pass the Mic</a><a href="https://aguocha.com/bubble-house.html">Bubble House</a><a class="nav-primary" href="https://aguocha.com/booking/">Book a call <span aria-hidden="true">↗</span></a></nav>
 </header>
 <main id="main">
 <section class="hero" id="top" aria-labelledby="hero-title">
@@ -46,8 +65,8 @@
     <h1 id="hero-title">Good Vibes Only <span class="tagline-tail">When I'm in Your Town</span></h1>
     <p class="service-intro">What brings you here?</p>
     <nav class="routes" aria-label="Choose your path">
-      <a class="route" href="https://aguocha.com/events/"><strong>Hire me for your party <span aria-hidden="true">↗</span></strong><span>Company parties, weddings, birthdays</span></a>
-      <a class="route" href="https://aguocha.com/booking/"><strong>Club residencies &amp; festivals <span aria-hidden="true">↗</span></strong><span>For venues, promoters and festival organisers</span></a>
+      <a class="route" href="#private-events"><strong>Hire me for your private event <span aria-hidden="true">↓</span></strong><span>Company parties, weddings, birthdays</span></a>
+      <a class="route" href="#clubs-festivals"><strong>Club residencies &amp; festivals <span aria-hidden="true">↓</span></strong><span>For venues, promoters and festival organisers</span></a>
       <a class="route" href="#artists"><strong>Collaborate as an artist <span aria-hidden="true">↓</span></strong><span>Perform live, or launch your song</span></a>
     </nav>
   </div>
@@ -60,19 +79,40 @@
     <p class="upcoming-more">More dates on <a href="https://www.instagram.com/djaguocha/">Instagram <span aria-hidden="true">↗</span></a></p>
   </div>
 </section>
+<section class="events" id="private-events" aria-labelledby="private-title"><div class="section-heading"><span class="section-number">01 / PRIVATE EVENTS</span><span class="section-caption">FOR YOU AND YOUR GUESTS</span></div><div class="events-grid"><h2 id="private-title">Private<br> events.</h2><div class="honest-status"><video class="section-video" src="/assets/home-private-events.mp4" poster="/assets/home-private-events-poster.jpg" width="960" height="540" muted loop playsinline preload="none" aria-hidden="true"></video><p>A live set in my signature mask, with lighting, projection and performers to fit your party.</p><a class="button" href="https://aguocha.com/events/">See events &amp; parties <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="events" id="clubs-festivals" aria-labelledby="clubs-title"><div class="section-heading"><span class="section-number">02 / CLUBS &amp; FESTIVALS</span><span class="section-caption">FOR VENUES AND PROMOTERS</span></div><div class="events-grid"><h2 id="clubs-title">Clubs &amp;<br> festivals.</h2><div class="honest-status"><video class="section-video spin" src="/assets/mask-spin.mp4" poster="/assets/mask-spin-poster.webp" width="540" height="540" muted loop playsinline preload="none" aria-hidden="true"></video><p>A recurring night at your club, or a set on your festival stage. Tell me about your room and your crowd, and we’ll talk through what could work.</p><a class="button" href="https://aguocha.com/booking/">Book a free call <span aria-hidden="true">↗</span></a></div></div></section>
 <section class="artists section-light" id="artists" aria-labelledby="artists-title">
-<div class="section-heading"><span class="section-number">01 / FOR THE ARTISTS</span><span class="section-caption">FIND YOUR EVENT</span></div>
+<div class="section-heading"><span class="section-number">03 / FOR THE ARTISTS</span></div>
 <h2 id="artists-title">Let’s work together.</h2>
+<figure class="session-figure"><video class="section-video" src="/assets/home-artists-session.mp4" poster="/assets/home-artists-session-poster.jpg" width="960" height="540" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption>From a Sukiyaki live session.</figcaption></figure>
 <div class="program-grid">
 <article class="program-panel"><h3>Pass<br> the Mic.</h3><p>An occasional live event for local artists.</p><a class="button section-cta" href="https://aguocha.com/pass-the-mic.html">Explore Pass the Mic <span aria-hidden="true">↗</span></a></article>
 <article class="program-panel"><h3>Releasing<br> a song?</h3><p>Launch it with a listening party.</p><a class="button section-cta" href="https://aguocha.com/listening-party/">Explore the listening party <span aria-hidden="true">↗</span></a></article>
 </div></section>
-<section class="spotify-block" id="listen" aria-labelledby="listen-title"><div class="spotify-copy"><p class="eyebrow">02 / LISTEN</p><h2 id="listen-title">Take the<br>music with you.</h2></div><div class="spotify-card listen-links"><a class="button" href="https://open.spotify.com/artist/5ymz8gAPHU5sgDUhdhVqzh"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M6.5 9.3c3.7-1.1 7.9-.8 11 1M7.2 12.4c3-.8 6.4-.5 9 1M7.9 15.3c2.4-.6 4.9-.4 7 .8" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a><a class="button" href="https://music.apple.com/us/artist/dj-agu-ocha/6785595320"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#fff"/><path d="M15.8 5.5v9.2a2.3 2.3 0 1 1-1.4-2.1V8.3L9.6 9.4v6.6a2.3 2.3 0 1 1-1.4-2.1V7.4z" fill="#000"/></svg>Apple Music</a></div></section>
+<section class="spotify-block" id="listen" aria-labelledby="listen-title"><div class="spotify-copy"><p class="eyebrow">04 / LISTEN</p><h2 id="listen-title">Take the<br>music with you.</h2></div><div class="spotify-card listen-links"><a class="button" href="https://open.spotify.com/artist/5ymz8gAPHU5sgDUhdhVqzh"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M6.5 9.3c3.7-1.1 7.9-.8 11 1M7.2 12.4c3-.8 6.4-.5 9 1M7.9 15.3c2.4-.6 4.9-.4 7 .8" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a><a class="button" href="https://music.apple.com/us/artist/dj-agu-ocha/6785595320"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#fff"/><path d="M15.8 5.5v9.2a2.3 2.3 0 1 1-1.4-2.1V8.3L9.6 9.4v6.6a2.3 2.3 0 1 1-1.4-2.1V7.4z" fill="#000"/></svg>Apple Music</a></div></section>
 
 </main>
 <footer><div class="footer-main"><span class="footer-name">AGU OCHA</span><a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><a href="https://aguocha.com/privacy.html">Privacy &amp; your information</a></div></footer>
 
 <script>
+(function () {
+  var hd = document.querySelector('.site-header'), bt = document.querySelector('.menu-toggle');
+  if (hd && bt) {
+    var set = function (o) { hd.classList.toggle('open', o); bt.setAttribute('aria-expanded', o ? 'true' : 'false'); };
+    bt.addEventListener('click', function () { set(!hd.classList.contains('open')); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && hd.classList.contains('open')) { set(false); bt.focus(); } });
+    hd.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+  }
+})();
+(function () {
+  var vs = document.querySelectorAll('.section-video');
+  if (!vs.length || !('IntersectionObserver' in window)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { var v = e.target; if (e.intersectionRatio >= 0.5) { v.play().catch(function () {}); } else if (!v.paused) { v.pause(); } });
+  }, { threshold: [0, 0.5] });
+  vs.forEach(function (v) { io.observe(v); });
+})();
 (function () {
   var now = Date.now(), left = 0;
   document.querySelectorAll('.poster-card[data-end]').forEach(function (c) {
