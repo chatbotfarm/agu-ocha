@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Events &amp; parties | DJ Agu Ocha</title>
+<meta name="description" content="Company and holiday parties, weddings and birthdays: sound, visuals and entertainment built around your event, with DJ Agu Ocha in his signature mask.">
+<link rel="canonical" href="https://aguocha.com/events/">
+<meta property="og:title" content="Events &amp; parties | DJ Agu Ocha">
+<meta property="og:description" content="Sound, visuals and entertainment built around your event, with DJ Agu Ocha in his signature mask.">
+<meta property="og:url" content="https://aguocha.com/events/"><meta property="og:type" content="website">
+<link rel="stylesheet" href="../qr.css">
+<style>
+.eyebrow { font-size: .85rem; letter-spacing: .12em; font-weight: 700; color: #ddd; }
+h1, h2 { overflow-wrap: anywhere; }
+.primary, .primary span { color: #fff; }
+.clip { margin: 28px 0 0; }
+.clip video { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; background: #000; border: 1px solid #777; }
+.clip figcaption { font-size: .9rem; color: #aaa; margin-top: 6px; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.list li { border-left: 4px solid #E52330; padding-left: 12px; }
+.list.add li { border-color: #777; }
+.text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.muted { color: #ddd; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+<style>
+header { flex-wrap: wrap; }
+header .flow-menu { flex: 1 1 100%; display: flex; align-items: center; gap: 6px 18px; flex-wrap: wrap; margin: 0; }
+header .flow-menu a { display: inline-flex; align-items: center; min-height: 44px; padding: 4px 0; font: 600 1rem/1.3 "Segoe UI", sans-serif; color: #fff; text-decoration: none; }
+header .flow-menu a:hover, header .flow-menu a[aria-current="page"] { text-decoration: underline; }
+header .flow-menu .nav-primary { padding: 8px 14px; background: #e52330; color: #000; gap: 6px; }
+header .flow-menu a:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><div class="wrap">
+<header><a class="brand" href="../index.html">DJ AGU OCHA</a><img class="mask" src="../assets/geometric-mask.png" width="64" height="64" alt=""><nav class="flow-menu" aria-label="Main navigation"><a href="https://aguocha.com/events/" aria-current="page">Events &amp; parties</a><a href="https://aguocha.com/pass-the-mic.html">Pass the Mic</a><a href="https://aguocha.com/bubble-house.html">Bubble House</a><a class="nav-primary" href="https://aguocha.com/booking/">Book a call <span aria-hidden="true">↗</span></a></nav></header>
+<main id="main">
+<p class="eyebrow">COMPANY PARTIES · HOLIDAY PARTIES · WEDDINGS · BIRTHDAYS</p>
+<h1>Your party, as an experience.</h1>
+<p class="intro">Sound, visuals and entertainment, built around your event, with me in my signature mask.</p>
+<a class="card primary" href="https://aguocha.com/booking/#book"><strong>Book a free call <span aria-hidden="true">↗</span></strong></a>
+
+<figure class="clip">
+<video src="../assets/listening-party-clip.mp4" poster="../assets/listening-party-poster.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="Party clip" aria-describedby="clip-cap"></video>
+<figcaption id="clip-cap">From a listening party I ran.</figcaption>
+</figure>
+
+<section aria-labelledby="h-every">
+<h2 id="h-every">Every party includes</h2>
+<ul class="list">
+<li>A live set, planned with you on the call.</li>
+<li>Requests and a do-not-play list are welcome.</li>
+</ul>
+</section>
+
+<section aria-labelledby="h-add">
+<h2 id="h-add">Add what fits your night</h2>
+<ul class="list add">
+<li>Lighting and projection with your logo</li>
+<li>Local performers, chosen with you</li>
+<li>The night filmed and edited</li>
+</ul>
+<p class="muted">Ten to twenty guests? <a href="../bubble-house.html">Ask about Bubble House</a>.</p>
+</section>
+
+<section aria-labelledby="h-next">
+<h2 id="h-next">What happens next</h2>
+<p>One free call about your event. Then a written proposal with the price.</p>
+<p class="muted">Prefer to write? <a href="../event-inquiry.html">Send your event details</a>.</p>
+</section>
+</main><footer><a href="../index.html">Explore Agu Ocha</a><a href="../privacy.html">Privacy &amp; your information</a></footer>
+</div>
+<script>
+(function () {
+  var v = document.querySelector('.clip video');
+  if (!v || !('IntersectionObserver' in window)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData)) return;
+  var userPaused = false, auto = false;
+  v.addEventListener('pause', function () { if (!auto) userPaused = true; auto = false; });
+  v.addEventListener('play', function () { if (!auto) userPaused = false; auto = false; });
+  new IntersectionObserver(function (e) {
+    var on = e[0].intersectionRatio >= 0.5;
+    if (on && v.paused && !userPaused) { auto = true; v.play().catch(function () { auto = false; }); }
+    else if (!on && !v.paused) { auto = true; v.pause(); }
+  }, { threshold: 0.5 }).observe(v);
+})();
+</script>
+</body></html>
