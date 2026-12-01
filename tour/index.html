@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Events &amp; Tour | DJ Agu Ocha</title>
-<meta name="description" content="Upcoming shows: No Public Address, Saturday November 28, 2026, 6–9 PM, Cambridge, MA; and 1 House / 2 Parties, Friday December 18, 2026, 8 PM–1 AM, Boston.">
+<meta name="description" content="Next show: 1 House / 2 Parties, Friday December 18, 2026, 8 PM–1 AM, Boston. Past events include No Public Address in Cambridge and the Boston Seaport doubleheader.">
 <link rel="canonical" href="https://aguocha.com/tour/">
 <meta property="og:title" content="Events &amp; Tour | DJ Agu Ocha">
-<meta property="og:description" content="Upcoming shows: No Public Address, Saturday November 28, 2026, 6–9 PM, Cambridge, MA; and 1 House / 2 Parties, Friday December 18, 2026, 8 PM–1 AM, Boston.">
+<meta property="og:description" content="Next show: 1 House / 2 Parties, Friday December 18, 2026, 8 PM–1 AM, Boston. Past events include No Public Address in Cambridge and the Boston Seaport doubleheader.">
 <meta property="og:url" content="https://aguocha.com/tour/"><meta property="og:type" content="website">
 <link rel="stylesheet" href="../qr.css">
 <style>.eyebrow{font-size:.85rem;letter-spacing:.12em;font-weight:700}h1,h2{overflow-wrap:anywhere}.status{border-left:4px solid #E52330;padding:4px 0 4px 20px}.context{border-top:1px solid #777;padding-top:28px}.series{display:grid;gap:16px}.series article{border:1px solid #777;padding:20px}.series h3{margin-top:0}.text-link{display:inline-flex;align-items:center;min-height:44px}.muted{color:#ddd}.past-date{font-weight:700}.archive{border:1px solid #777;padding:24px}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{min-height:44px;display:inline-flex;align-items:center}@media(min-width:650px){.series{grid-template-columns:1fr 1fr}}</style>
@@ -36,18 +36,7 @@ header .flow-menu a:focus-visible { outline: 2px solid white; outline-offset: 2p
 <h1>Catch me live.</h1>
 <p class="intro">Find out what’s next, or look back at past events.</p>
 <section id="upcoming" aria-labelledby="future-title" class="status">
-<h2 id="future-title">Upcoming shows</h2>
-<article class="next-show" id="npa" data-end="2026-11-28T21:00:00-05:00">
-<h3>No Public Address</h3>
-<p class="past-date"><time datetime="2026-11-28T18:00-05:00">Saturday, November 28, 2026</time> · 6–9 PM<br>100 Putnam Ave, Cambridge, MA</p>
-<p>Ten artists, one stage. I’m on the decks, supporting every performance.</p>
-<a class="card primary tickets" href="https://www.eventbrite.com/e/no-public-address-tickets-2004398667371?aff=oddtdtcreator"><strong>Get tickets <span aria-hidden="true">↗</span></strong></a>
-<figure class="reel">
-<video src="../assets/no-public-address.mp4" poster="../assets/no-public-address-poster.jpg" width="540" height="846" muted loop playsinline controls preload="none" aria-label="No Public Address lineup reel" aria-describedby="npa-lineup"></video>
-<p id="npa-lineup" class="sr">Lineup: Kianangela, Kiyah Da Angel, Sabi, Eli Energy, Squiya, SMP Drakco, NEFE, Chace Bankz, Boston Mooks, YOOKASH.</p>
-</figure>
-<p><a class="text-link" href="https://music.apple.com/us/playlist/no-public-address/pl.u-r2yBDbXIRMdW5yd">Hear the performers <span aria-hidden="true">↗</span></a> · <a class="text-link" href="https://www.instagram.com/nopublicaddress/">Event details: @nopublicaddress <span aria-hidden="true">↗</span></a></p>
-</article>
+<h2 id="future-title">Next show</h2>
 <article class="next-show" id="dec18">
 <h3 class="sr">1 House / 2 Parties</h3>
 <p class="sr"><time datetime="2026-12-18">Friday, December 18, 2026</time>, Boston</p>
@@ -70,10 +59,10 @@ header .flow-menu a:focus-visible { outline: 2px solid white; outline-offset: 2p
 <h2 id="past-title">Past events</h2>
 <p class="muted">Kept for reference, not as upcoming invitations.</p>
 <div class="past-list">
-<article class="archive" id="npa-past" hidden>
+<article class="archive" id="npa-past">
 <h3>No Public Address</h3>
 <p class="past-date"><time datetime="2026-11-28">November 28, 2026</time> · Cambridge</p>
-<p>Ten artists, one stage. I was on the decks, supporting every performance.</p>
+<p>Six artists, one stage. I was on the decks, supporting every performance.</p>
 <a class="text-link" href="https://music.apple.com/us/playlist/no-public-address/pl.u-r2yBDbXIRMdW5yd">Hear the performers <span aria-hidden="true">↗</span></a>
 </article>
 <article class="archive">
@@ -91,28 +80,11 @@ header .flow-menu a:focus-visible { outline: 2px solid white; outline-offset: 2p
 </main><footer><a href="../index.html">Explore Agu Ocha</a><a href="../privacy.html">Privacy &amp; your information</a></footer>
 </div><script>
 (function () {
-  var now = Date.now();
-  var n = document.getElementById('npa');
-  if (n && now > Date.parse(n.getAttribute('data-end'))) {
-    n.remove();
-    var p = document.getElementById('npa-past'); if (p) p.hidden = false;
-  }
-  if (now > Date.parse('2026-12-19T01:00:00-05:00')) {
+  if (Date.now() > Date.parse('2026-12-19T01:00:00-05:00')) {
     var b = document.querySelector('#dec18 .rsvp'); if (b) b.remove();
     var q = document.querySelector('#dec18 .passed'); if (q) q.hidden = false;
+    document.getElementById('future-title').textContent = 'Last show';
   }
-  if (!document.querySelector('.next-show .rsvp, .next-show .tickets')) document.getElementById('future-title').textContent = 'Last show';
-  var v = document.querySelector('.reel video');
-  if (!v || !('IntersectionObserver' in window)) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData)) return;
-  var userPaused = false, auto = false;
-  v.addEventListener('pause', function () { if (!auto) userPaused = true; auto = false; });
-  v.addEventListener('play', function () { if (!auto) userPaused = false; auto = false; });
-  new IntersectionObserver(function (e) {
-    var on = e[0].intersectionRatio >= 0.5;
-    if (on && v.paused && !userPaused) { auto = true; v.play().catch(function () { auto = false; }); }
-    else if (!on && !v.paused) { auto = true; v.pause(); }
-  }, { threshold: 0.5 }).observe(v);
 })();
 </script>
 </body></html>
