@@ -1,0 +1,66 @@
+/* One Mic. Your Energy. Shared by the /one-mic/ pages; loads after /style.css. */
+
+/* Lifecycle: <html data-phase> is set by one-mic.js. An element with data-in shows only in the phases it lists. */
+html[data-phase="call"] [data-in]:not([data-in~="call"]),
+html[data-phase="lineup"] [data-in]:not([data-in~="lineup"]),
+html[data-phase="after"] [data-in]:not([data-in~="after"]),
+html[data-phase="recap"] [data-in]:not([data-in~="recap"]){display:none!important}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 6%}
+.om-hero{display:grid;gap:24px;align-items:center;padding:28px 0 48px}
+.om-hero h1{font-size:clamp(30px,9.4vw,80px);max-width:none}
+.om-hero .subpage-intro{margin:22px 0 0;max-width:34em}
+.om-with{font-size:15px;color:#bbb;margin:12px 0 0}
+.status{display:inline-block;border-left:3px solid var(--red);padding-left:12px;font-weight:700;font-size:16px;margin:22px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.button.ghost{background:transparent;border:2px solid #fff}
+.button.ghost:hover{background:#fff;color:#000}
+.patch{display:block;width:min(60vw,280px);height:auto;margin:0 auto}
+/* The trades a page speaks to: one row on a phone, a loose cluster beside the headline on a wide screen. */
+.trades{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
+.trades img{display:block;width:calc((100% - 32px)/5);max-width:96px;height:auto}
+.kicker{font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--red);margin:0 0 12px;text-transform:uppercase}
+section.block{padding:48px 0 8px}
+section.block.closing{padding-bottom:56px}
+.om-hero .eyebrow,.subpage-hero .eyebrow{flex-wrap:nowrap}
+.eyebrow>*{min-width:0}
+.eyebrow a{text-decoration:underline;text-underline-offset:4px;padding:14px 0}
+
+/* Who the page is for: the same three labels, in the same order, on every audience page. */
+.who{display:flex;flex-wrap:wrap;gap:6px;margin:-10px 0 22px}
+.who a{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 9px;border:2px solid #fff;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+@media(min-width:420px){.who{gap:8px}.who a{padding:0 12px;font-size:12px;letter-spacing:.08em}}
+.who a:hover{background:#fff;color:#000}
+.who a[aria-current]{background:#fff;color:#000}
+section.block h2{margin-bottom:22px}
+.block p{max-width:62ch;font-size:17px;line-height:1.6;margin:0 0 14px}
+.text-link{text-decoration:underline;text-underline-offset:4px;font-weight:700;border-bottom:0;padding-bottom:0;font-size:inherit}
+
+/* Lists */
+.fit{list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:62ch}
+.fit li{border-left:3px solid var(--red);padding-left:12px;font-size:17px;line-height:1.5}
+.fit strong{display:block}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:16px;max-width:62ch}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:start;font-size:17px;line-height:1.5}
+.steps li::before{content:counter(s);font:900 28px/1.1 var(--display);color:var(--red)}
+
+/* White band with route cards */
+.ways{background:#fff;color:#000;margin-top:56px;padding:56px 0 64px}
+.ways h2{margin-bottom:24px}
+.cards{display:grid;gap:14px}
+.card{border:2px solid #000;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card strong{font:900 20px/1.2 var(--display);letter-spacing:-.03em;text-transform:uppercase}
+.card span{font-size:15px;line-height:1.5}
+.card:hover,.card:focus-visible{background:#000;color:#fff}
+.ways .note{font-size:14px;color:#444;margin:18px 0 0}
+a:focus-visible,.button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+@media(min-width:760px){
+ .om-hero{grid-template-columns:1.4fr 1fr;padding:40px 0 64px}
+ .om-hero h1{font-size:clamp(40px,5.8vw,72px)}
+ .om-hero.solo{grid-template-columns:1fr}
+ .trades{gap:14px 18px;max-width:420px;margin:0 auto}
+ .trades img{width:112px;max-width:none}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .cards.three{grid-template-columns:repeat(3,1fr)}
+}
