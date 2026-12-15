@@ -146,11 +146,11 @@ window.SUNO_VIBEZ_CONFIG = {
   },
 
   /* ---- Operational promises stated on the page --------------------------
-   * selectedContactDays is the window for contacting creators whose track is
-   * SELECTED. It is deliberately NOT a universal response SLA: no workflow is
-   * verified to reply to every submitter, so no page may promise one.
-   * Public wording: "If your track is selected, we'll contact you within
-   * seven days."
+   * The public promise (owner-approved 15 Dec 2026) is a decision email to
+   * EVERY submitter within 2 business days, sent by the GHL playlist
+   * workflows. Pages state it in words: "you'll hear from us within 2
+   * business days with our decision." selectedContactDays is kept only for
+   * the dormant setReplyDate() helper in assets/thank-you.js.
    */
   selectedContactDays: 7,
   submissionsPerCreatorPerMonth: 1,
